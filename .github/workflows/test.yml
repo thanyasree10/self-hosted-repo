@@ -23,7 +23,7 @@ jobs:
 
       - name: Test Connectivity
         run: |
-          ping -c 4 10.0.142.134
+          ping -c 4 10.0.138.197
 
       - name: Connect to Private EC2
         run: |
