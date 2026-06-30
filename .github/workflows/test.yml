@@ -29,7 +29,7 @@ jobs:
         run: |
           ssh -i ~/.ssh/id_rsa \
             -o StrictHostKeyChecking=yes \
-            ec2-user@10.0.142.134 << 'EOF'
+            ec2-user@10.0.138.197 << 'EOF'
             echo "Connected Successfully"
             hostname
             whoami
